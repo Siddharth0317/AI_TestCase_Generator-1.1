@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+*.db
+execution.log
+*.png
+intent_model/
+ner_model/  
