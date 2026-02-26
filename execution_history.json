@@ -1,0 +1,40 @@
+[
+    {
+        "timestamp": "2026-02-26 13:38:10",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click login button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify login success",
+                "status": "PASS"
+            }
+        ]
+    }
+]

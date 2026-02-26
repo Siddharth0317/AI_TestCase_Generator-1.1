@@ -61,3 +61,36 @@ http://127.0.0.1:8000/docs
 
 Frontend:
 http://localhost:8501
+
+# AI-Based Automated Test Case Generator
+
+## Overview
+This project converts natural language software requirements into structured test cases and automatically executes them using Selenium WebDriver.
+
+## Architecture
+User Requirement → Intent Classification → NER → Test Case Generation → Smart Selenium Execution
+
+## Technologies Used
+- Python
+- FastAPI
+- spaCy (NLP)
+- Selenium WebDriver
+- Streamlit
+- ChromeDriver
+
+## Features
+- Intent classification (6 functional intents)
+- Named entity recognition
+- Dynamic test case generation
+- Intelligent locator detection
+- Automated web execution
+- Execution reporting
+
+## How to Run
+
+1. Activate virtual environment
+2. Start backend:
+   uvicorn backend.main:app --reload
+3. Start frontend:
+   streamlit run frontend/app.py
+4. Enter requirement and execute
