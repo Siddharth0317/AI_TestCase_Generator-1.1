@@ -44,8 +44,7 @@ python train_ner.py
 
 ### 5. Run Backend
 
-cd ../../backend
-uvicorn main:app --reload
+uvicorn backend.main:app --reload
 
 ### 6. Run Frontend
 

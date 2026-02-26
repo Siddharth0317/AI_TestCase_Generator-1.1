@@ -1,24 +1,12 @@
-def score_test_case(test_case, entities):
+def score_test_case(case, entities):
 
-    score = 0
-
-    # More entities → higher score
-    score += len(entities) * 2
-
-    # More steps → better coverage
-    score += len(test_case["steps"])
-
+    score = len(entities)*3 + len(case["steps"])*2
     return score
 
 
 def select_best(candidates, entities):
 
-    scored = []
-
-    for case in candidates:
-        score = score_test_case(case, entities)
-        scored.append((score, case))
-
-    scored.sort(reverse=True, key=lambda x: x[0])
+    scored = [(score_test_case(c,entities),c) for c in candidates]
+    scored.sort(reverse=True, key=lambda x:x[0])
 
     return scored[0][1]

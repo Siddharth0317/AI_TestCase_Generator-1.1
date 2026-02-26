@@ -1,7 +1,15 @@
+import os
 import spacy
 
-nlp = spacy.load("intent_model")
+# Get absolute path of the intent_model folder
+current_dir = os.path.dirname(__file__)
+model_path = os.path.join(current_dir, "intent_model")
+
+# Load model using full path
+nlp = spacy.load(model_path)
+
 
 def predict_intent(text):
     doc = nlp(text)
-    return max(doc.cats, key=doc.cats.get)
+    scores = doc.cats
+    return max(scores, key=scores.get)

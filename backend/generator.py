@@ -5,32 +5,20 @@ def generate_candidates(intent, entities):
 
     candidates = []
 
-    # Template 1
     candidates.append({
         "title": f"Verify {intent} functionality",
         "steps": [
             f"Open application",
-            f"{actor} performs {action}"
+            f"{actor} performs {action}",
+            "Validate response"
         ],
         "expected": "System behaves correctly"
     })
 
-    # Template 2
-    candidates.append({
-        "title": f"Check {intent} scenario",
-        "steps": [
-            f"Navigate to relevant page",
-            f"Execute {action}",
-            "Validate response"
-        ],
-        "expected": "Expected outcome observed"
-    })
-
-    # Template 3
     candidates.append({
         "title": f"Validate {intent} edge case",
         "steps": [
-            f"Provide test input",
+            "Provide test input",
             f"Trigger {action}",
             "Observe behavior"
         ],
