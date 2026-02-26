@@ -50,6 +50,7 @@ uvicorn backend.main:app --reload
 
 cd ../frontend
 streamlit run app.py
+https://the-internet.herokuapp.com/login
 
 ---
 

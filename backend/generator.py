@@ -1,28 +1,88 @@
-def generate_candidates(intent, entities):
+def generate_test_case(intent, entities):
 
-    actor = entities.get("ACTOR", "User")
-    action = entities.get("ACTION", "perform action")
+    if intent == "LOGIN":
+        return {
+            "title": "Login Functionality Test",
+            "steps": [
+                "Open application",
+                "Enter username",
+                "Enter password",
+                "Click login button",
+                "Verify login success"
+            ],
+            "expected": "User should be logged in successfully"
+        }
 
-    candidates = []
+    elif intent == "REGISTER":
+        return {
+            "title": "User Registration Test",
+            "steps": [
+                "Open registration page",
+                "Enter username",
+                "Enter email",
+                "Enter password",
+                "Click submit button",
+                "Verify registration success"
+            ],
+            "expected": "User account should be created successfully"
+        }
 
-    candidates.append({
-        "title": f"Verify {intent} functionality",
-        "steps": [
-            f"Open application",
-            f"{actor} performs {action}",
-            "Validate response"
-        ],
-        "expected": "System behaves correctly"
-    })
+    elif intent == "SEARCH":
+        return {
+            "title": "Search Functionality Test",
+            "steps": [
+                "Open application",
+                "Enter search keyword",
+                "Click search button",
+                "Verify search results displayed"
+            ],
+            "expected": "Relevant search results should be displayed"
+        }
 
-    candidates.append({
-        "title": f"Validate {intent} edge case",
-        "steps": [
-            "Provide test input",
-            f"Trigger {action}",
-            "Observe behavior"
-        ],
-        "expected": "Correct validation message"
-    })
+    elif intent == "CRUD":
+        return {
+            "title": "CRUD Operation Test",
+            "steps": [
+                "Open application",
+                "Navigate to data management page",
+                "Enter new data",
+                "Click save button",
+                "Verify data saved successfully"
+            ],
+            "expected": "Data should be created or updated successfully"
+        }
 
-    return candidates
+    elif intent == "VALIDATION":
+        return {
+            "title": "Input Validation Test",
+            "steps": [
+                "Open application",
+                "Enter invalid input",
+                "Click submit button",
+                "Verify validation error message"
+            ],
+            "expected": "Appropriate validation error should be displayed"
+        }
+
+    elif intent == "AUTHORIZATION":
+        return {
+            "title": "Authorization Test",
+            "steps": [
+                "Open application",
+                "Login with restricted user",
+                "Attempt restricted action",
+                "Verify access denied message"
+            ],
+            "expected": "User should not be allowed to access restricted resource"
+        }
+
+    else:
+        return {
+            "title": "Generic Test Case",
+            "steps": [
+                "Open application",
+                "Perform action",
+                "Verify expected behavior"
+            ],
+            "expected": "System should behave as expected"
+        }

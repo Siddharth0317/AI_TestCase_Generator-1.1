@@ -1,76 +1,108 @@
 import streamlit as st
 import requests
-import pandas as pd
 
 st.set_page_config(page_title="AI Test Case Generator", layout="wide")
 
-st.title("🤖 AI-Based Automated Test Case Generator")
+st.title("AI-Based Test Case Generator with Selenium Execution")
 
-st.markdown("Enter a software requirement to generate structured test cases.")
+# ---------------- USER INPUT ---------------- #
 
-text = st.text_area("Requirement Input", height=120)
-url = st.text_input("Enter Website URL for Testing (e.g., https://example.com)")
+requirement = st.text_area("Enter Requirement:", height=120)
+url = st.text_input("Enter Website URL (Optional for Execution):")
 
 col1, col2 = st.columns(2)
 
-# ---------------- GENERATE ----------------
-if col1.button("Generate Test Case"):
+generate_clicked = col1.button("Generate Test Case")
+execute_clicked = col2.button("Execute Test Case")
 
-    if text.strip() == "":
-        st.warning("Please enter a requirement.")
+# ---------------- GENERATE ---------------- #
+
+if generate_clicked:
+
+    if requirement.strip() == "":
+        st.error("Please enter a requirement.")
     else:
-        response = requests.post(
-            "http://127.0.0.1:8000/generate",
-            json={"text": text}
-        )
-
-        data = response.json()
-
-        st.subheader("🔍 Intent Detection")
-        st.success(f"Predicted Intent: {data['intent']}")
-
-        st.subheader("📌 Extracted Entities")
-
-        if data["entities"]:
-            df = pd.DataFrame(
-                data["entities"].items(),
-                columns=["Entity Type", "Value"]
+        try:
+            response = requests.post(
+                "http://127.0.0.1:8000/generate",
+                json={"text": requirement}
             )
-            st.table(df)
-        else:
-            st.info("No entities detected.")
 
-        st.subheader("🧪 Generated Test Case")
+            if response.status_code == 200:
+                data = response.json()
 
-        test_case = data["best_test_case"]
+                st.subheader("Predicted Intent")
+                st.info(data.get("intent", "Not available"))
 
-        st.markdown(f"**Title:** {test_case['title']}")
+                st.subheader("Extracted Entities")
+                st.write(data.get("entities", []))
 
-        st.markdown("**Steps:**")
-        for i, step in enumerate(test_case["steps"], 1):
-            st.write(f"{i}. {step}")
+                test_case = data.get("test_case", {})
 
-        st.markdown(f"**Expected Result:** {test_case['expected']}")
+                st.subheader("Generated Test Case")
+                st.write("Title:", test_case.get("title", ""))
+                st.write("Expected:", test_case.get("expected", ""))
 
-# ---------------- EXECUTE ----------------
-if col2.button("Execute with Selenium"):
+                st.write("Steps:")
+                for step in test_case.get("steps", []):
+                    st.write("-", step)
 
-    if text.strip() == "":
-        st.warning("Please enter a requirement.")
-    else:
-        response = requests.post(
-            "http://127.0.0.1:8000/execute",
-            json={"text": text, "url": url}
-        )       
-
-        result = response.json()
-
-        st.subheader("🚀 Execution Results")
-
-        for step in result["execution_result"]:
-            if step.get("status") == "PASS":
-                st.success(f"✔ {step['step']}")
-            elif step.get("status") == "SKIPPED":
-                st.warning(f"⚠ {step['step']} - Skipped")
             else:
-                st.error(f"❌ Error: {step}")
+                st.error(f"Backend Error: {response.text}")
+
+        except Exception as e:
+            st.error(f"Connection Error: {e}")
+
+
+# ---------------- EXECUTE ---------------- #
+
+if execute_clicked:
+
+    if requirement.strip() == "":
+        st.error("Please enter a requirement.")
+    else:
+        try:
+            response = requests.post(
+                "http://127.0.0.1:8000/execute",
+                json={"text": requirement, "url": url}
+            )
+
+            if response.status_code == 200:
+                data = response.json()
+
+                st.subheader("Predicted Intent")
+                st.info(data.get("intent", "Not available"))
+
+                st.subheader("Generated Test Case")
+                test_case = data.get("test_case", {})
+
+                st.write("Title:", test_case.get("title", ""))
+                st.write("Expected:", test_case.get("expected", ""))
+
+                st.write("Steps:")
+                for step in test_case.get("steps", []):
+                    st.write("-", step)
+
+                # ---- Execution Result ---- #
+                execution_result = data.get("execution_result", [])
+
+                st.subheader("Execution Result")
+
+                for step in execution_result:
+                    status = step.get("status", "")
+                    message = step.get("step", "")
+
+                    if status == "PASS":
+                        st.success(f"{message} - PASS")
+                    elif status == "FAIL":
+                        st.error(f"{message} - FAIL")
+                    elif status == "SKIPPED":
+                        st.warning(f"{message} - SKIPPED")
+                    else:
+                        st.write(step)
+
+            else:
+                st.error(f"Backend Error: {response.text}")
+
+        except Exception as e:
+            st.error(f"Connection Error: {e}")
