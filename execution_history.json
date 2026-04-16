@@ -36,5 +36,1474 @@
                 "status": "PASS"
             }
         ]
+    },
+    {
+        "timestamp": "2026-02-27 15:34:55",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click login button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify login success",
+                "status": "PASS"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-27 15:37:41",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click login button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify login success",
+                "status": "PASS"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 07:27:40",
+        "title": "User Registration Test",
+        "steps": [
+            "Open registration page",
+            "Enter username",
+            "Enter email",
+            "Enter password",
+            "Click submit button",
+            "Verify registration success"
+        ],
+        "expected": "User account should be created successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://demoqa.com/automation-practice-form",
+                "status": "PASS"
+            },
+            {
+                "step": "Open registration page",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter email",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter password",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Click submit button",
+                "status": "FAIL",
+                "error": "Message: element click intercepted: Element is not clickable at point (1037, 811)\n  (Session info: chrome=145.0.7632.117); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0xe97dd3\n\t0xe97e14\n\t0xca1db0\n\t0xcf28f8\n\t0xcf0b09\n\t0xcee4c2\n\t0xced6d4\n\t0xce1e88\n\t0xd0ea3c\n\t0xce18c4\n\t0xd0ec04\n\t0xd2b621\n\t0xd0e7d6\n\t0xce0049\n\t0xce0e04\n\t0x10f6924\n\t0x10f1bf7\n\t0x110f5a0\n\t0xeb0f58\n\t0xeb891d\n\t0xea0648\n\t0xea0812\n\t0xe8a21a\n\t0x76085d49\n\t0x7769d80b\n\t0x7769d791\n",
+                "screenshot": "screenshot_1772243855.png"
+            },
+            {
+                "step": "Verify registration success",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 07:31:23",
+        "title": "User Registration Test",
+        "steps": [
+            "Open registration page",
+            "Enter username",
+            "Enter email",
+            "Enter password",
+            "Click submit button",
+            "Verify registration success"
+        ],
+        "expected": "User account should be created successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://demoqa.com/automation-practice-form",
+                "status": "PASS"
+            },
+            {
+                "step": "Open registration page",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter email",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter password",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Click submit button",
+                "status": "FAIL",
+                "error": "Message: element click intercepted: Element is not clickable at point (1037, 824)\n  (Session info: chrome=145.0.7632.117); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0xe97dd3\n\t0xe97e14\n\t0xca1db0\n\t0xcf28f8\n\t0xcf0b09\n\t0xcee4c2\n\t0xced6d4\n\t0xce1e88\n\t0xd0ea3c\n\t0xce18c4\n\t0xd0ec04\n\t0xd2b621\n\t0xd0e7d6\n\t0xce0049\n\t0xce0e04\n\t0x10f6924\n\t0x10f1bf7\n\t0x110f5a0\n\t0xeb0f58\n\t0xeb891d\n\t0xea0648\n\t0xea0812\n\t0xe8a21a\n\t0x76085d49\n\t0x7769d80b\n\t0x7769d791\n",
+                "screenshot": "screenshot_1772244077.png"
+            },
+            {
+                "step": "Verify registration success",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 07:58:55",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click login button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify login success",
+                "status": "PASS"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:19:01",
+        "title": "User Registration Test",
+        "steps": [
+            "Open registration page",
+            "Enter username",
+            "Enter email",
+            "Enter password",
+            "Click submit button",
+            "Verify registration success"
+        ],
+        "expected": "User account should be created successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open registration page",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter email",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click submit button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify registration success",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:20:27",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click login button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify login success",
+                "status": "PASS"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:21:23",
+        "title": "Input Validation Test",
+        "steps": [
+            "Open application",
+            "Enter invalid input",
+            "Click submit button",
+            "Verify validation error message"
+        ],
+        "expected": "Appropriate validation error should be displayed",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://demoqa.com/webtables",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter invalid input",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Click submit button",
+                "status": "FAIL",
+                "error": "Message: element not interactable\n  (Session info: chrome=145.0.7632.117); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0xe87dd3\n\t0xe87e14\n\t0xc91bee\n\t0xcdd354\n\t0xcd1e88\n\t0xcfea3c\n\t0xcd18c4\n\t0xcfec04\n\t0xd1b621\n\t0xcfe7d6\n\t0xcd0049\n\t0xcd0e04\n\t0x10e6924\n\t0x10e1bf7\n\t0x10ff5a0\n\t0xea0f58\n\t0xea891d\n\t0xe90648\n\t0xe90812\n\t0xe7a21a\n\t0x76085d49\n\t0x7769d80b\n\t0x7769d791\n",
+                "screenshot": "screenshot_1772247079.png"
+            },
+            {
+                "step": "Verify validation error message",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:23:32",
+        "title": "Input Validation Test",
+        "steps": [
+            "Open application",
+            "Enter invalid input",
+            "Click submit button",
+            "Verify validation error message"
+        ],
+        "expected": "Appropriate validation error should be displayed",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://www.seleniumeasy.com/lander",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter invalid input",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Click submit button",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Verify validation error message",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:31:10",
+        "title": "Authorization Test",
+        "steps": [
+            "Open application",
+            "Login with restricted user",
+            "Attempt restricted action",
+            "Verify access denied message"
+        ],
+        "expected": "User should not be allowed to access restricted resource",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/basic_auth",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Login with restricted user",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Attempt restricted action",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Verify access denied message",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:31:27",
+        "title": "Authorization Test",
+        "steps": [
+            "Open application",
+            "Login with restricted user",
+            "Attempt restricted action",
+            "Verify access denied message"
+        ],
+        "expected": "User should not be allowed to access restricted resource",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/basic_auth",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Login with restricted user",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Attempt restricted action",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Verify access denied message",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:32:18",
+        "title": "Authorization Test",
+        "steps": [
+            "Open application",
+            "Login with restricted user",
+            "Attempt restricted action",
+            "Verify access denied message"
+        ],
+        "expected": "User should not be allowed to access restricted resource",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/basic_auth",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Login with restricted user",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Attempt restricted action",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Verify access denied message",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:35:01",
+        "title": "User Registration Test",
+        "steps": [
+            "Open registration page",
+            "Enter username",
+            "Enter email",
+            "Enter password",
+            "Click submit button",
+            "Verify registration success"
+        ],
+        "expected": "User account should be created successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/basic_auth",
+                "status": "PASS"
+            },
+            {
+                "step": "Open registration page",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter email",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter password",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Click submit button",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Verify registration success",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:36:10",
+        "title": "User Registration Test",
+        "steps": [
+            "Open registration page",
+            "Enter username",
+            "Enter email",
+            "Enter password",
+            "Click submit button",
+            "Verify registration success"
+        ],
+        "expected": "User account should be created successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open registration page",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter email",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click submit button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify registration success",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:37:16",
+        "title": "User Registration Test",
+        "steps": [
+            "Open registration page",
+            "Enter username",
+            "Enter email",
+            "Enter password",
+            "Click submit button",
+            "Verify registration success"
+        ],
+        "expected": "User account should be created successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open registration page",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter email",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click submit button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify registration success",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:42:58",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click login button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify login success",
+                "status": "PASS"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:45:28",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click login button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify login success",
+                "status": "PASS"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:47:27",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click login button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify login success",
+                "status": "PASS"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:52:42",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://demoqa.com/automation-practice-form",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter password",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Click login button",
+                "status": "FAIL",
+                "error": "Message: element click intercepted: Element is not clickable at point (1037, 821)\n  (Session info: chrome=145.0.7632.117); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0xe87dd3\n\t0xe87e14\n\t0xc91db0\n\t0xce28f8\n\t0xce0b09\n\t0xcde4c2\n\t0xcdd6d4\n\t0xcd1e88\n\t0xcfea3c\n\t0xcd18c4\n\t0xcfec04\n\t0xd1b621\n\t0xcfe7d6\n\t0xcd0049\n\t0xcd0e04\n\t0x10e6924\n\t0x10e1bf7\n\t0x10ff5a0\n\t0xea0f58\n\t0xea891d\n\t0xe90648\n\t0xe90812\n\t0xe7a21a\n\t0x76085d49\n\t0x7769d80b\n\t0x7769d791\n",
+                "screenshot": "screenshot_1772248957.png"
+            },
+            {
+                "step": "Verify login success",
+                "status": "FAIL"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:53:37",
+        "title": "User Registration Test",
+        "steps": [
+            "Open registration page",
+            "Enter username",
+            "Enter email",
+            "Enter password",
+            "Click submit button",
+            "Verify registration success"
+        ],
+        "expected": "User account should be created successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://demoqa.com/automation-practice-form",
+                "status": "PASS"
+            },
+            {
+                "step": "Open registration page",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter email",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter password",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Click submit button",
+                "status": "FAIL",
+                "error": "Message: element click intercepted: Element is not clickable at point (1037, 811)\n  (Session info: chrome=145.0.7632.117); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0xe87dd3\n\t0xe87e14\n\t0xc91db0\n\t0xce28f8\n\t0xce0b09\n\t0xcde4c2\n\t0xcdd6d4\n\t0xcd1e88\n\t0xcfea3c\n\t0xcd18c4\n\t0xcfec04\n\t0xd1b621\n\t0xcfe7d6\n\t0xcd0049\n\t0xcd0e04\n\t0x10e6924\n\t0x10e1bf7\n\t0x10ff5a0\n\t0xea0f58\n\t0xea891d\n\t0xe90648\n\t0xe90812\n\t0xe7a21a\n\t0x76085d49\n\t0x7769d80b\n\t0x7769d791\n",
+                "screenshot": "screenshot_1772249013.png"
+            },
+            {
+                "step": "Verify registration success",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:53:48",
+        "title": "User Registration Test",
+        "steps": [
+            "Open registration page",
+            "Enter username",
+            "Enter email",
+            "Enter password",
+            "Click submit button",
+            "Verify registration success"
+        ],
+        "expected": "User account should be created successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://demoqa.com/automation-practice-form",
+                "status": "PASS"
+            },
+            {
+                "step": "Open registration page",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter email",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter password",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Click submit button",
+                "status": "FAIL",
+                "error": "Message: element click intercepted: Element is not clickable at point (1037, 732)\n  (Session info: chrome=145.0.7632.117); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0xe87dd3\n\t0xe87e14\n\t0xc91db0\n\t0xce28f8\n\t0xce0b09\n\t0xcde4c2\n\t0xcdd6d4\n\t0xcd1e88\n\t0xcfea3c\n\t0xcd18c4\n\t0xcfec04\n\t0xd1b621\n\t0xcfe7d6\n\t0xcd0049\n\t0xcd0e04\n\t0x10e6924\n\t0x10e1bf7\n\t0x10ff5a0\n\t0xea0f58\n\t0xea891d\n\t0xe90648\n\t0xe90812\n\t0xe7a21a\n\t0x76085d49\n\t0x7769d80b\n\t0x7769d791\n",
+                "screenshot": "screenshot_1772249024.png"
+            },
+            {
+                "step": "Verify registration success",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:55:48",
+        "title": "User Registration Test",
+        "steps": [
+            "Open registration page",
+            "Enter username",
+            "Enter email",
+            "Enter password",
+            "Click submit button",
+            "Verify registration success"
+        ],
+        "expected": "User account should be created successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://demoqa.com/automation-practice-form",
+                "status": "PASS"
+            },
+            {
+                "step": "Open registration page",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter email",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter password",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Click submit button",
+                "status": "FAIL",
+                "error": "Message: element click intercepted: Element is not clickable at point (1037, 811)\n  (Session info: chrome=145.0.7632.117); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0xe87dd3\n\t0xe87e14\n\t0xc91db0\n\t0xce28f8\n\t0xce0b09\n\t0xcde4c2\n\t0xcdd6d4\n\t0xcd1e88\n\t0xcfea3c\n\t0xcd18c4\n\t0xcfec04\n\t0xd1b621\n\t0xcfe7d6\n\t0xcd0049\n\t0xcd0e04\n\t0x10e6924\n\t0x10e1bf7\n\t0x10ff5a0\n\t0xea0f58\n\t0xea891d\n\t0xe90648\n\t0xe90812\n\t0xe7a21a\n\t0x76085d49\n\t0x7769d80b\n\t0x7769d791\n",
+                "screenshot": "screenshot_1772249144.png"
+            },
+            {
+                "step": "Verify registration success",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:56:57",
+        "title": "User Registration Test",
+        "steps": [
+            "Open registration page",
+            "Enter username",
+            "Enter email",
+            "Enter password",
+            "Click submit button",
+            "Verify registration success"
+        ],
+        "expected": "User account should be created successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/register",
+                "status": "PASS"
+            },
+            {
+                "step": "Open registration page",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter email",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter password",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Click submit button",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Verify registration success",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:57:25",
+        "title": "User Registration Test",
+        "steps": [
+            "Open registration page",
+            "Enter username",
+            "Enter email",
+            "Enter password",
+            "Click submit button",
+            "Verify registration success"
+        ],
+        "expected": "User account should be created successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open registration page",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter email",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click submit button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify registration success",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:58:04",
+        "title": "User Registration Test",
+        "steps": [
+            "Open registration page",
+            "Enter username",
+            "Enter email",
+            "Enter password",
+            "Click submit button",
+            "Verify registration success"
+        ],
+        "expected": "User account should be created successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open registration page",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter email",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click submit button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify registration success",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 08:59:29",
+        "title": "User Registration Test",
+        "steps": [
+            "Open registration page",
+            "Enter username",
+            "Enter email",
+            "Enter password",
+            "Click submit button",
+            "Verify registration success"
+        ],
+        "expected": "User account should be created successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open registration page",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter email",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click submit button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify registration success",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 09:02:35",
+        "title": "User Registration Test",
+        "steps": [
+            "Open registration page",
+            "Enter username",
+            "Enter email",
+            "Enter password",
+            "Click submit button",
+            "Verify registration success"
+        ],
+        "expected": "User account should be created successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open registration page",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter email",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click submit button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify registration success",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 09:11:21",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://practicetestautomation.com/practice-test-login/",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click login button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify login success",
+                "status": "FAIL"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 09:15:52",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://www.amazon.in/",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter password",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Click login button",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Verify login success",
+                "status": "FAIL"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 09:43:27",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://practicetestautomation.com",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter password",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Click login button",
+                "status": "FAIL",
+                "error": "Message: element not interactable\n  (Session info: chrome=145.0.7632.117); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x677dd3\n\t0x677e14\n\t0x481bee\n\t0x4cd354\n\t0x4c1e88\n\t0x4eea3c\n\t0x4c18c4\n\t0x4eec04\n\t0x50b621\n\t0x4ee7d6\n\t0x4c0049\n\t0x4c0e04\n\t0x8d6924\n\t0x8d1bf7\n\t0x8ef5a0\n\t0x690f58\n\t0x69891d\n\t0x680648\n\t0x680812\n\t0x66a21a\n\t0x76085d49\n\t0x7769d80b\n\t0x7769d791\n",
+                "screenshot": "screenshot_1772252001.png"
+            },
+            {
+                "step": "Verify login success",
+                "status": "FAIL"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 09:49:15",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://practicetestautomation.com",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter password",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Click login button",
+                "status": "FAIL",
+                "error": "Message: element not interactable\n  (Session info: chrome=145.0.7632.117); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x677dd3\n\t0x677e14\n\t0x481bee\n\t0x4cd354\n\t0x4c1e88\n\t0x4eea3c\n\t0x4c18c4\n\t0x4eec04\n\t0x50b621\n\t0x4ee7d6\n\t0x4c0049\n\t0x4c0e04\n\t0x8d6924\n\t0x8d1bf7\n\t0x8ef5a0\n\t0x690f58\n\t0x69891d\n\t0x680648\n\t0x680812\n\t0x66a21a\n\t0x76085d49\n\t0x7769d80b\n\t0x7769d791\n",
+                "screenshot": "screenshot_1772252349.png"
+            },
+            {
+                "step": "Verify login success",
+                "status": "FAIL"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 09:52:03",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click login button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify login success",
+                "status": "PASS"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 10:01:48",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click login button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify login success",
+                "status": "PASS"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 10:11:38",
+        "title": "CRUD Operation Test",
+        "steps": [
+            "Open application",
+            "Navigate to data management page",
+            "Enter new data",
+            "Click save button",
+            "Verify data saved successfully"
+        ],
+        "expected": "Data should be created or updated successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://example.com",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Navigate to data management page",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter new data",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Click save button",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Verify data saved successfully",
+                "status": "SKIPPED"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 10:24:10",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click login button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify login success",
+                "status": "PASS"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 10:30:56",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click login button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify login success",
+                "status": "PASS"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-02-28 10:34:58",
+        "title": "Login Functionality Test",
+        "steps": [
+            "Open application",
+            "Enter username",
+            "Enter password",
+            "Click login button",
+            "Verify login success"
+        ],
+        "expected": "User should be logged in successfully",
+        "execution_result": [
+            {
+                "step": "Opened URL: https://the-internet.herokuapp.com/login",
+                "status": "PASS"
+            },
+            {
+                "step": "Open application",
+                "status": "SKIPPED"
+            },
+            {
+                "step": "Enter username",
+                "status": "PASS"
+            },
+            {
+                "step": "Enter password",
+                "status": "PASS"
+            },
+            {
+                "step": "Click login button",
+                "status": "PASS"
+            },
+            {
+                "step": "Verify login success",
+                "status": "PASS"
+            }
+        ]
     }
 ]
